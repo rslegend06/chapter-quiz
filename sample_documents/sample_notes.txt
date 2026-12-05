@@ -1,0 +1,21 @@
+Chapter 3: Cellular Respiration
+
+Cellular respiration is the process by which cells break down glucose to produce ATP (adenosine triphosphate), the energy currency of the cell. This process occurs in three main stages: glycolysis, the citric acid cycle (Krebs cycle), and oxidative phosphorylation.
+
+Glycolysis
+Glycolysis takes place in the cytoplasm and does not require oxygen. One molecule of glucose (6 carbons) is split into two molecules of pyruvate (3 carbons each). During this process, a net gain of 2 ATP and 2 NADH are produced. Glycolysis consists of 10 enzymatic steps, divided into an energy-investment phase (steps 1-5) and an energy-payoff phase (steps 6-10).
+
+The Citric Acid Cycle
+Pyruvate enters the mitochondrial matrix where it is converted to acetyl-CoA, releasing one CO2 and producing one NADH per pyruvate. The acetyl-CoA then enters the citric acid cycle. For each glucose molecule, the cycle turns twice. Each turn produces: 3 NADH, 1 FADH2, 1 ATP (via GTP), and 2 CO2. The cycle regenerates oxaloacetate to continue.
+
+Oxidative Phosphorylation
+This stage occurs in the inner mitochondrial membrane. Electrons from NADH and FADH2 pass through the electron transport chain (Complexes I-IV), releasing energy used to pump protons into the intermembrane space. This creates an electrochemical gradient. Protons flow back through ATP synthase (Complex V), driving ATP synthesis. Approximately 2.5 ATP per NADH and 1.5 ATP per FADH2 are produced. Oxygen serves as the final electron acceptor, forming water.
+
+Total ATP Yield
+Per glucose: Glycolysis (2 ATP + 2 NADH), Pyruvate oxidation (2 NADH), Citric acid cycle (2 ATP + 6 NADH + 2 FADH2). Theoretical maximum: ~30-32 ATP per glucose in eukaryotes.
+
+Key Regulatory Points
+Phosphofructokinase-1 (PFK-1) is the main regulatory enzyme in glycolysis, inhibited by ATP and citrate, activated by AMP. The citric acid cycle is regulated by substrate availability and product inhibition. Oxidative phosphorylation rate depends on ADP availability.
+
+Anaerobic Conditions
+Without oxygen, oxidative phosphorylation stops. Cells rely on glycolysis alone. In humans, pyruvate is converted to lactate, regenerating NAD+ to keep glycolysis running. This produces only 2 ATP per glucose.
